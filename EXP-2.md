@@ -28,11 +28,22 @@ Where:
 	7)Stop the program
 
 # MATLAB CODE :
+<img width="1034" height="1416" alt="bsp exp2 code1" src="https://github.com/user-attachments/assets/e67ff504-197c-4dd3-b56c-922dd822f591" />
+<img width="1600" height="1478" alt="bsp exp2 code2" src="https://github.com/user-attachments/assets/6294b0dc-10fb-4e4e-80a5-b02e6cbcb5be" />
+
+
 
 # OUTPUT GRAPH :
+<img width="899" height="1292" alt="bsp exp2 output1" src="https://github.com/user-attachments/assets/93ae2807-4ba1-4546-82d9-2aadc5f4a352" />
+<img width="939" height="1336" alt="bsp exp2 output2" src="https://github.com/user-attachments/assets/b194b1ac-4b77-4d71-96a6-9590d03f5678" />
+
+
 
 # Result :
-Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
+<img width="1466" height="492" alt="bsp exp2 res" src="https://github.com/user-attachments/assets/edc776da-7121-4ed5-b995-61a2cdb28a7c" />
+
+
+
 
 
 
