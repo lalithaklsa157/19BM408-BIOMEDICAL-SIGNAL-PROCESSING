@@ -31,10 +31,19 @@ brain injuries. MATLAB provides efficient tools for signal visualization and pro
 6.	Display the result
 
 # MAT LAB CODE :
+<img width="1080" height="1413" alt="exp10 code1" src="https://github.com/user-attachments/assets/4568f187-d05c-4a0d-af7a-129f5ba4ced6" />
+<img width="1600" height="1454" alt="exp10 code2" src="https://github.com/user-attachments/assets/9f2d41a4-7a0a-4b6b-ba84-6c994d764600" />
+
+
 
 # OUTPUT GRAPH :
+<img width="1142" height="899" alt="exp10 output" src="https://github.com/user-attachments/assets/1bab202d-17d2-4fdf-9379-6d58b16657c8" />
+
+
 
 # RESULT :
-The EEG signal was successfully analyzed and its waveform was visualized using MATLAB
+<img width="1528" height="1051" alt="exp10 res" src="https://github.com/user-attachments/assets/62abefff-9026-47aa-a126-241f3acf19bc" />
+
+
 
 
